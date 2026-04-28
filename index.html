@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Law & Order in Elizabethan England</title>
+<style>
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: #0f0f14;
+    color: #e8e2d6;
+    line-height: 1.6;
+  }
+
+  header {
+    background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.55)),
+      url(https://i.natgeofe.com/n/fb2875fc-bad9-44f8-8c45-fab6184719b7/20240629-0302-Jonathan%20Irish-NGCW-CITI-AA-London-_7R57614-Enhanced-NR.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 3px solid #c9a66b;
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 2.8rem;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(0,0,0,0.8);
+  }
+
+  header p {
+    margin-top: 10px;
+    color: #c9a66b;
+    text-shadow: 0 0 8px rgba(0,0,0,0.8);
+  }
+
+  nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: #1a1a22;
+    padding: 12px;
+    position: sticky;
+    top: 0;
+  }
+
+  nav a {
+    color: #e8e2d6;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+  }
+
+  nav a:hover {
+    background: #c9a66b;
+    color: #111;
+  }
+
+  section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+  }
+
+  section.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  h2 {
+    color: #c9a66b;
+    border-left: 4px solid #c9a66b;
+    padding-left: 10px;
+  }
+
+  .card {
+    background: #1b1b24;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+  }
+
+  footer {
+    text-align: center;
+    padding: 30px;
+    background: #1a1a22;
+    margin-top: 40px;
+    color: #c9a66b;
+  }
+
+  .highlight {
+    color: #c9a66b;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Law & Order in Elizabethan England</h1>
+  <p>A deep dive into crime, punishment, and justice during the reign of Queen Elizabeth I</p>
+</header>
+
+<nav>
+  <a href="#overview">Overview</a>
+  <a href="#crime">Crime</a>
+  <a href="#law">Law System</a>
+  <a href="#punishment">Punishments</a>
+  <a href="#society">Society</a>
+</nav>
+
+<section id="overview">
+  <h2>Overview</h2>
+  <div class="card">
+    During the Elizabethan era (1558–1603), England maintained strict laws and a harsh justice system. The government used severe punishments to control crime and maintain order in a rapidly growing society.
+  </div>
+</section>
+
+<section id="crime">
+  <h2>Crime in Elizabethan England</h2>
+  <div class="card">
+    Crime was common in cities like London, especially in crowded areas where poverty was widespread.
+    <div class="grid">
+      <div><span class="highlight">Theft:</span> One of the most common crimes, punished harshly.</div>
+      <div><span class="highlight">Vagrancy:</span> Being homeless or unemployed could be illegal.</div>
+      <div><span class="highlight">Fraud:</span> Deception in markets and trade.</div>
+    </div>
+  </div>
+</section>
+
+<section id="law">
+  <h2>Law System</h2>
+  <div class="card">
+    Law enforcement was handled by constables and local officials. There was no formal police force, so communities played a major role in reporting crimes.
+  </div>
+</section>
+
+<section id="punishment">
+  <h2>Punishments</h2>
+  <div class="card">
+    Punishments were designed to be public and frightening so the people would be discouraged to commit any crimes.
+    <div class="grid">
+      <div>⚔️ Execution (hanging or beheading)</div>
+      <div>🔒 Stocks and pillory humiliation</div>
+      <div>🔥 Branding for repeat offenders</div>
+      <div>🧺 Whipping and fines</div>
+    </div>
+  </div>
+</section>
+
+<section id="society">
+  <h2>Society & Order</h2>
+  <div class="card">
+    Elizabethan society was strictly hierarchical, with the monarchy and nobility at the top and peasants at the bottom. Laws were used to preserve this structure.
+  </div>
+</section>
+
+<footer>
+  Created by Manning Fuller
+</footer>
+
+<script>
+  const sections = document.querySelectorAll('section');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  }, { threshold: 0.2 });
+  sections.forEach(sec => observer.observe(sec));
+</script>
+
+</body>
+</html>
+
+
